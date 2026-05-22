@@ -1,0 +1,15 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch LoginFrm",
+            "request": "launch",
+            "mainClass": "view.user.LoginFrm",
+            "classPaths": [
+                "bin",
+                "lib/mysql-connector-j-9.7.0.jar"
+            ]
+        }
+    ]
+}
